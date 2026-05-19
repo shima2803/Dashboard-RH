@@ -6,7 +6,7 @@ Projeto de dashboard interativo desenvolvido em **Power BI**, com foco na análi
 
 ## Preview do Dashboard
 
-![Dashboard de Recursos Humanos](imagem/dash%2001.png)
+![Dashboard de Recursos Humanos](./Lab%2005%20-%20Recursos%20Humanos/imagem/dash%2001.png)
 
 ## Indicadores (KPIs)
 
